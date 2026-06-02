@@ -2,7 +2,8 @@
 
 A relational database project for managing a school **Book Bank** — a library system that issues free textbooks to students (Classes 5–12), tracks returns, and generates fines for overdue books.
 
-> **Academic project** — built as part of a Database Management Systems course.
+> **Academic project completed in 2022** as part of a Database Management Systems course.  
+> The original presentation with ER diagrams and SQL screenshots is available here: [View Presentation (Google Drive)](https://docs.google.com/presentation/d/1VgrtyTJP51GM5r57_JOKVxZd3_tCvhkd/edit?usp=sharing&ouid=118308907528196928195&rtpof=true&sd=true)
 
 ---
 
